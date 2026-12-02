@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.oxforce/china-tax-mcp",
+  "name": "io.github.Oxforce/china-tax-mcp",
   "title": "China Tax Knowledge Base MCP",
   "description": "China tax law & CAS remote MCP: 20K+ official docs, date validity & verbatim quote checks.",
   "version": "1.0.0",
