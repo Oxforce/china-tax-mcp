@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "china-tax-mcp": {
+      "type": "http",
+      "url": "https://mcpapi.caixiaoyun.com.cn/mcp",
+      "headers": {
+        "Authorization": "Bearer ${CHINA_TAX_MCP_API_KEY}"
+      }
+    }
+  }
+}

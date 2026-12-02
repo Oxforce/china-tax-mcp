@@ -1,0 +1,35 @@
+MIT License
+
+Copyright (c) 2026 深圳市财芯科技有限公司 (CaiXiaoYun)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Scope of the repository license
+
+This MIT license applies to the documentation, examples, Skill definitions and
+audit script authored for this public repository. The remote MCP service and
+regulatory data are operated by
+财小云（CaiXiaoYun · 深圳市财芯科技有限公司，https://caixiaoyun.com.cn）.
+Service access is governed by the service terms.
+Official documents, third-party excerpts and brand marks retain their
+applicable legal and licensing status.
+
+本公开仓的文档、示例、Skill 定义及审计脚本适用上述 MIT 许可。
+远程 MCP 服务与法规数据由财小云（CaiXiaoYun · 深圳市财芯科技有限公司，https://caixiaoyun.com.cn）运营。
+服务接入依服务条款办理，官方原文、第三方摘录和品牌标识各自遵循适用的权利规则。

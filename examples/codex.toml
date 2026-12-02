@@ -1,0 +1,7 @@
+# Merge this table into your personal Codex config.toml.
+# To authorize in a browser, run: codex mcp login china-tax-mcp
+[mcp_servers.china-tax-mcp]
+url = "https://mcpapi.caixiaoyun.com.cn/mcp"
+
+# For API key authentication instead, supply the key through this environment variable.
+# bearer_token_env_var = "CHINA_TAX_MCP_API_KEY"

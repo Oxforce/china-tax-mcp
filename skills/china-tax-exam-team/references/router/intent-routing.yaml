@@ -1,0 +1,132 @@
+{
+  "default_intent": "general",
+  "routes": [
+    {
+      "intent": "cpa-cta-joint",
+      "triggers": [
+        "跨会计准则与多税种联算综合大题",
+        "CPA 税法与税务师涉税实务混合案例",
+        "税会差异纳税调整表合并长题",
+        "2026 新增值税法切换叠加企所汇算综合题",
+        "错账调账叠加企业所得税与增值税重算"
+      ],
+      "primary_expert": "references/experts/cpa-exam.md",
+      "secondary_experts": [
+        "references/experts/cta-exam.md"
+      ],
+      "mandatory_audit_gate": "references/experts/exam-citation-auditor.md"
+    },
+    {
+      "intent": "junior",
+      "triggers": [
+        "初级会计考试",
+        "初级会计实务",
+        "经济法基础",
+        "小企业会计准则",
+        "会计档案保管期限",
+        "初级不定项选择题"
+      ],
+      "primary_expert": "references/experts/junior-exam.md",
+      "secondary_experts": [],
+      "mandatory_audit_gate": "references/experts/exam-citation-auditor.md"
+    },
+    {
+      "intent": "intermediate",
+      "triggers": [
+        "中级会计考试",
+        "中级会计实务",
+        "中级经济法",
+        "中级财务管理",
+        "中级简答题三段式",
+        "政府补助与或有事项长分录"
+      ],
+      "primary_expert": "references/experts/intermediate-exam.md",
+      "secondary_experts": [],
+      "mandatory_audit_gate": "references/experts/exam-citation-auditor.md"
+    },
+    {
+      "intent": "cpa",
+      "triggers": [
+        "CPA 考试",
+        "注册会计师考试",
+        "注会专业阶段与综合阶段",
+        "合并报表丧失控制权与股份支付",
+        "中国注册会计师独立性准则第 1 号",
+        "长期资产进项税额抵扣暂行办法"
+      ],
+      "primary_expert": "references/experts/cpa-exam.md",
+      "secondary_experts": [],
+      "mandatory_audit_gate": "references/experts/exam-citation-auditor.md"
+    },
+    {
+      "intent": "cta",
+      "triggers": [
+        "税务师考试",
+        "税法（一）",
+        "税法（二）",
+        "涉税服务实务",
+        "涉税服务相关法律",
+        "土地增值税清算与跨县市预缴",
+        "税务行政复议清税与担保前置"
+      ],
+      "primary_expert": "references/experts/cta-exam.md",
+      "secondary_experts": [],
+      "mandatory_audit_gate": "references/experts/exam-citation-auditor.md"
+    },
+    {
+      "intent": "senior",
+      "triggers": [
+        "高级会计师考试",
+        "高级会计实务开卷案例",
+        "企业内部控制评价与重大缺陷",
+        "全面预算与管理会计应用指引",
+        "政府会计平行记账",
+        "数据资源入表与可持续披露准则"
+      ],
+      "primary_expert": "references/experts/senior-exam.md",
+      "secondary_experts": [],
+      "mandatory_audit_gate": "references/experts/exam-citation-auditor.md"
+    },
+    {
+      "intent": "audit",
+      "triggers": [
+        "审计师考试",
+        "审计相关基础知识",
+        "审计理论与实务",
+        "国家审计准则审计署令第 8 号",
+        "内部审计工作规定",
+        "经济责任审计直接责任与领导责任",
+        "财政违法行为处罚处分条例"
+      ],
+      "primary_expert": "references/experts/audit-exam.md",
+      "secondary_experts": [],
+      "mandatory_audit_gate": "references/experts/exam-citation-auditor.md"
+    },
+    {
+      "intent": "answer-audit",
+      "triggers": [
+        "核校考题参考答案与解析草稿",
+        "复核真题解析法条原句与现行效力",
+        "检查模拟卷答案算式与借贷平衡",
+        "教研讲义引文与新旧法纠偏"
+      ],
+      "primary_expert": "references/experts/exam-citation-auditor.md",
+      "secondary_experts": [],
+      "mandatory_audit_gate": "references/experts/exam-citation-auditor.md"
+    },
+    {
+      "intent": "general",
+      "triggers": [
+        "未指明证书层级的财税考题",
+        "通用会计分录与税额计算练习题",
+        "选择题判断题计算题综合题答疑",
+        "备考新旧法规口径对照"
+      ],
+      "primary_expert": "references/experts/cpa-exam.md",
+      "secondary_experts": [
+        "references/experts/junior-exam.md"
+      ],
+      "mandatory_audit_gate": "references/experts/exam-citation-auditor.md"
+    }
+  ]
+}

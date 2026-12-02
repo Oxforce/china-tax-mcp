@@ -1,0 +1,187 @@
+{
+  "default_intent": "general",
+  "routes": [
+    {
+      "intent": "citations",
+      "triggers": [
+        "核对文号和引文",
+        "审阅税务意见书",
+        "审合同涉税条款",
+        "审查 AI 草稿引文",
+        "核查原文偏差",
+        "逐条核验法规引用",
+        "查证这段文号是否编造"
+      ],
+      "primary_expert": "references/experts/citation-auditor.md",
+      "secondary_experts": [],
+      "mandatory_audit_gate": "references/experts/citation-auditor.md"
+    },
+    {
+      "intent": "equity-crossborder",
+      "triggers": [
+        "跨境股权转让",
+        "非居民转让境内股权",
+        "离岸信托跨境分配",
+        "涉及双边税收协定的股权转让",
+        "境外收付股权对价"
+      ],
+      "primary_expert": "references/experts/equity-ma-advisor.md",
+      "secondary_experts": [
+        "references/experts/crossborder-withholding.md",
+        "references/experts/validity-guard.md"
+      ],
+      "mandatory_audit_gate": "references/experts/citation-auditor.md"
+    },
+    {
+      "intent": "crossborder",
+      "triggers": [
+        "向境外支付特许权使用费",
+        "向境外支付股息",
+        "向境外支付利息",
+        "向境外支付服务费",
+        "对外支付税务备案",
+        "非居民企业预提所得税",
+        "双边税收协定受益所有人",
+        "常设机构判定"
+      ],
+      "primary_expert": "references/experts/crossborder-withholding.md",
+      "secondary_experts": [
+        "references/experts/validity-guard.md"
+      ],
+      "mandatory_audit_gate": "references/experts/citation-auditor.md"
+    },
+    {
+      "intent": "equity",
+      "triggers": [
+        "境内非上市股权转让",
+        "平价或低价转让股权正当理由",
+        "上市公司限售股减持个税",
+        "境内居民离岸信托个税申报",
+        "企业重组特殊性税务处理",
+        "母子公司资产划转税务处理"
+      ],
+      "primary_expert": "references/experts/equity-ma-advisor.md",
+      "secondary_experts": [
+        "references/experts/validity-guard.md"
+      ],
+      "mandatory_audit_gate": "references/experts/citation-auditor.md"
+    },
+    {
+      "intent": "iit-payroll",
+      "triggers": [
+        "全年一次性奖金单独计税",
+        "年终奖个税筹划",
+        "个人所得税年度汇算",
+        "专项附加扣除标准",
+        "子女教育赡养老人扣除",
+        "上市公司股票期权个税",
+        "解除劳动关系一次性补偿金免税",
+        "劳务报酬预扣预缴"
+      ],
+      "primary_expert": "references/experts/iit-payroll.md",
+      "secondary_experts": [
+        "references/experts/validity-guard.md"
+      ],
+      "mandatory_audit_gate": "references/experts/citation-auditor.md"
+    },
+    {
+      "intent": "cit-annual-filing",
+      "triggers": [
+        "企业所得税汇算清缴",
+        "A105000 纳税调整",
+        "业务招待费税前扣除比例",
+        "广告费和业务宣传费扣除限额",
+        "职工福利费教育经费工会经费扣除",
+        "企业所得税亏损弥补年限",
+        "关联方债资比利息扣除",
+        "跨期费用追补扣除"
+      ],
+      "primary_expert": "references/experts/cit-annual-filing.md",
+      "secondary_experts": [
+        "references/experts/validity-guard.md"
+      ],
+      "mandatory_audit_gate": "references/experts/citation-auditor.md"
+    },
+    {
+      "intent": "invoice-deduction",
+      "triggers": [
+        "数电票红冲与开具规范",
+        "增值税进项税额抵扣",
+        "进项税额转出情形",
+        "异常增值税扣税凭证处理",
+        "企业所得税税前扣除凭证管理办法",
+        "无票支出税前扣除补救",
+        "不动产与混合用途长期资产进项抵扣",
+        "差旅费交通票据抵扣进项"
+      ],
+      "primary_expert": "references/experts/invoice-deduction.md",
+      "secondary_experts": [
+        "references/experts/validity-guard.md"
+      ],
+      "mandatory_audit_gate": "references/experts/citation-auditor.md"
+    },
+    {
+      "intent": "accounting-treatment",
+      "triggers": [
+        "企业会计准则账务处理",
+        "会计分录与借贷平账",
+        "收入准则时段法与时点法",
+        "新租赁准则使用权资产折旧",
+        "金融资产分类与减值准则",
+        "长期股权投资成本法转权益法",
+        "企业数据资源相关会计处理暂行规定",
+        "财政部会计准则实施问答"
+      ],
+      "primary_expert": "references/experts/accounting-treatment.md",
+      "secondary_experts": [],
+      "mandatory_audit_gate": "references/experts/citation-auditor.md"
+    },
+    {
+      "intent": "incentives",
+      "triggers": [
+        "小规模纳税人免征增值税起征点",
+        "小型微利企业所得税优惠",
+        "500 万元以下设备器具一次性扣除",
+        "研发费用加计扣除资格",
+        "高新技术企业 15% 优惠税率",
+        "增值税期末留抵退税条件",
+        "先进制造业增值税加计抵减"
+      ],
+      "primary_expert": "references/experts/incentive-checker.md",
+      "secondary_experts": [
+        "references/experts/validity-guard.md"
+      ],
+      "mandatory_audit_gate": "references/experts/citation-auditor.md"
+    },
+    {
+      "intent": "validity",
+      "triggers": [
+        "指定交易日政策是否有效",
+        "新旧增值税法衔接过渡",
+        "法规是否已废止或修订",
+        "已公布尚未施行条文核查",
+        "两个版本法规条款对比",
+        "政策执行截止日延续核查"
+      ],
+      "primary_expert": "references/experts/validity-guard.md",
+      "secondary_experts": [],
+      "mandatory_audit_gate": "references/experts/citation-auditor.md"
+    },
+    {
+      "intent": "general",
+      "triggers": [
+        "通用财税政策依据查询",
+        "印花税税目与税率查询",
+        "契税税率与购房减免口径",
+        "房产税从价与从租计征规定",
+        "车船税与环保资源税通用查询",
+        "附加税费与社保非税通用查询",
+        "一般纳税人资格登记基本规则",
+        "未命中专项的中国财税问题"
+      ],
+      "primary_expert": "references/experts/validity-guard.md",
+      "secondary_experts": [],
+      "mandatory_audit_gate": "references/experts/citation-auditor.md"
+    }
+  ]
+}

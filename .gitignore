@@ -1,0 +1,18 @@
+# Local files and caches
+.DS_Store
+._*
+__MACOSX/
+__pycache__/
+*.py[cod]
+
+# Original release archives are distributed separately
+*.zip
+
+# Private client configuration and credentials
+.env
+.env.*
+.mcp.json
+.cursor/
+.codex/
+*.pem
+*.key

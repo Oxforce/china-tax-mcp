@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "china-tax-mcp": {
+      "url": "https://mcpapi.caixiaoyun.com.cn/mcp"
+    }
+  }
+}
