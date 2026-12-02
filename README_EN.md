@@ -28,7 +28,7 @@ Try asking “Which provision of China's VAT Law covers the threshold for small-
 
 ## Coverage and Skills
 
-The public snapshot of 20 November 2026 covers more than 20,000 full-text documents and 240,000 individually locatable provisions across 24 subject areas. More than 19,000 documents have an official source URL. The service refreshes its public figures with weekly data updates. [Dated snapshots](docs/weekly-updates.md)
+The public snapshot of 1 December 2026 covers more than 20,000 full-text documents and 240,000 individually locatable provisions across 24 subject areas. More than 19,000 documents have an official source URL. The service refreshes its public figures with weekly data updates. [Dated snapshots](docs/weekly-updates.md)
 
 The 12 companion Skills cover general research, specialist practice, a coordinated practice team and exam preparation. Choose the practice team or individual practice Skills for the same task. Download an original ZIP from the official catalog. For an identically named GitHub Release asset, compare its SHA-256 with the official checksum list for **that version**. [Definitions and download links](README.md#12-枚配套-skill) · [Official checksums](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/SHA256SUMS)
 
