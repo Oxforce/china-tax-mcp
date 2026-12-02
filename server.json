@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.oxforce/china-tax-mcp",
+  "title": "China Tax Knowledge Base MCP",
+  "description": "China tax law & CAS remote MCP: 20K+ official docs, date validity & verbatim quote checks.",
+  "version": "1.0.0",
+  "websiteUrl": "https://chinataxmcp.caixiaoyun.com.cn/",
+  "icons": [
+    {
+      "src": "https://chinataxmcp.caixiaoyun.com.cn/assets/ctk-logo-tile-128.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "128x128"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/Oxforce/china-tax-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcpapi.caixiaoyun.com.cn/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <CHINA_TAX_MCP_API_KEY> (optional if client supports OAuth 2.1 dynamic registration)",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

@@ -64,7 +64,7 @@ PROMPT_HASHES = [
     "a0958bd709a98a9279b56f9682eb18d30ab8bd6b2abe981c35d52179db86fd23",
 ]
 CORE = set("""
-README.md README_EN.md CHANGELOG.md SECURITY.md LICENSE .gitignore
+README.md README_EN.md CHANGELOG.md SECURITY.md LICENSE .gitignore server.json glama.json
 .github/ISSUE_TEMPLATE/bug_report.md .github/ISSUE_TEMPLATE/policy_request.md
 docs/pricing-and-access.md docs/weekly-updates.md docs/faq.md
 examples/claude-code.md examples/cursor.json examples/codex.toml examples/workbuddy.md
