@@ -4,7 +4,7 @@
 
 [![Streamable HTTP](https://img.shields.io/badge/MCP-Streamable_HTTP-126596)](examples/generic-streamable-http.json) [![OAuth 2.1](https://img.shields.io/badge/Auth-OAuth_2.1-08775b)](https://chinataxmcp.caixiaoyun.com.cn/testing.html#route-oauth) [![MIT License](https://img.shields.io/badge/License-MIT-475569)](LICENSE)
 
-中国财税知识库 MCP 通过模型上下文协议（MCP），让 AI 客户端按业务发生日检索中国财税法规、会计准则和官方问答。回答可以追到具体文号、条款和官方出处，供财务人员、顾问和开发者复核。
+中国财税知识库 MCP 是可追溯的财税 AI 基础设施，为 AI 提供带文号、条款、施行状态和官方出处的财税依据。通过模型上下文协议（MCP），AI 客户端可按业务日查政策、找条款、核引用，让 AI 回答财税问题，有据可查。
 
 <img src="assets/og-cover.png" width="640" alt="中国财税知识库 MCP，可查政策、找条款、核引用">
 
@@ -37,7 +37,7 @@
 
 ## 三组真实溯源对照
 
-以下案例取自官网 2026-11-26 导出的只读示例。表中的结论对应所列业务日。企业办理申报时，还需核实本企业的事实和适用条件。
+以下案例取自官网 2026-12-04 导出的只读示例。表中的结论对应所列业务日。企业办理申报时，还需核实本企业的事实和适用条件。
 
 ### 1. 同是月销售额 8.5 万元，跨年后依据如何变化？
 
@@ -65,7 +65,7 @@
 | 《企业所得税法实施条例》第四十三条，业务招待费 | 原文支持，可核对发生额的 60% 与当年销售（营业）收入的 5‰ 两项限制。[第四十三条原文](https://xzfg.moj.gov.cn/front/law/detail?LawID=1741) |
 | 财税〔2025〕999号 | **待核验。** 库内未定位到对应公开文件。请起草人补充发文机关或原件，取得依据前从正式意见中移出。 |
 
-## 12 枚配套 Skill
+## 12 枚财税 Skill
 
 各 Skill 定义了客户端处理一类任务时的检索顺序、核验条件和输出格式。实务总专家团与“通用 + 专项单点”二选一，以免对同一提问重复触发。考试专家团单独用于备考。
 
@@ -115,13 +115,13 @@ Linux 可将最后一段命令 `shasum -a 256 -c -` 换为 `sha256sum -c -`。�
 
 创始终身会员在个人版服务存续期内有效，至少保障 36 个月。个人自用、对外有偿服务和多人使用分别适用相应授权。可以在已连接的客户端询问套餐、到期日和剩余额度。[完整权益说明](docs/pricing-and-access.md) · [官网定价](https://chinataxmcp.caixiaoyun.com.cn/pricing.html)
 
-## 运营与维护
+## 所属与运营
 
-产品与远程 MCP 服务由 **财小云（CaiXiaoYun · 深圳市财芯科技有限公司，<https://caixiaoyun.com.cn>）** 运营维护。公开仓的文档、示例与 Skill 定义采用 MIT 许可。远程服务使用与法规资料另有适用条款。[许可证与适用范围](LICENSE)
+中国财税知识库 MCP 为 **中兴新云旗下** 产品，由 **深圳市财芯科技有限公司（财小云，<https://caixiaoyun.com.cn>）** 运营。公开仓的文档、示例与 Skill 定义采用 MIT 许可。远程服务使用与法规资料另有适用条款。[许可证与适用范围](LICENSE)
 
 ## 发起人与作者背景（Maintainer / Author）
 
-项目由 Haning（[@Oxforce](https://github.com/Oxforce)）发起，聚焦中国财税数字化与可追溯 AI 基础设施实践（本仓仅发布产品公开文档与配套 Skill，不代表任何个人雇主观点）。
+项目由 Haning（[@Oxforce](https://github.com/Oxforce)）发起，聚焦中国财税数字化与可追溯 AI 基础设施实践（本仓仅发布产品公开文档与财税 Skill，不代表任何个人雇主观点）。
 
 ## 联系与交流
 
