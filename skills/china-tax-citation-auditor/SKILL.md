@@ -12,7 +12,7 @@ description: "审阅税务意见书、税务顾问报告草稿、合同涉税条
 ## 一、建立逐条审校底稿与四档清单
 
 1. 先在本地拆出文稿中的全部文号、题名、条号、带引号原句、适用日期与原稿位置，保留同一句在不同业务日的每一次使用，送工具前脱敏去除客户身份信息。
-2. 用 `get_source` 定位原件、`get_clause` 回读完整条款与 `clause_context` 中的“可以/应当”、工作日/自然日、比例与但书；再将原稿连续 `quote` 与 `as_of` 按 1–10 项分批送 `validate_citations`，并逐件调用 `check_validity(source_id, as_of)` 查 `clause_validity`。
+2. 用 `get_source` 定位原件、`get_clause` 回读完整条款与 `clause_context` 中的“可以/应当”、工作日/自然日、比例与但书；再将原稿连续 `quote` 与 `as_of` 每题精选 1–8 条送 `validate_citations`，并逐件调用 `check_validity(source_id, as_of)` 查 `clause_validity`。
 3. 按返回顺序关联 `accepted`、`quote_verified`、`char_span` 与 `as_of_verdict`；原句未通过时保留原稿错处，用 `get_clause` 回读正确原句重试一次，再按原稿位置归入四档：
    - **通过**：文号、条号、原句坐标与适用日均获证，且原稿解释未删改原文条件。
    - **原文偏差**：已定位原件但条号、原句或释义有偏差，列明最小改动与原文坐标。

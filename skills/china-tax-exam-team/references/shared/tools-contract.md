@@ -13,17 +13,25 @@
 见 next_step、prompts 与 china-tax-mcp://playbook/core；已装 china-tax-* Skill 从其规范。
 ```
 
+## 每题取证预算
+
+`search_evidence` 的 `top_k` 为 1–8，默认 5，常规 5–8。每题 `search_evidence` 与 `get_source` 合计最多 8 次。`get_clause` 和 `trace_relations` 不占检索预算，优先用 `get_clause` 读取条文全文。
+
+每题向 `validate_citations` 提交最多 8 条引文，跨批次合计。每条引文从 `get_clause` 返回原文逐字截取，只选直接支持结论的句子。作答正文须写出 `verified_reference_table` 中对应的规范题名或文号。
+
+对 `EFFECTIVE_OBSERVED` 或缺少官方效力标签的文件，逐字核引通过后才可注明“原文已核对”，效力另写“官方现行效力待确认”。优先检索并核引具备正面官方效力证明且适用于业务日的主法规。
+
 ## 接入确认与首连自检
 
 确认宿主已发现 `china-tax-mcp` 执行实时法规检索与引文核验。若未发现 `china-tax-mcp`，先暂停给出确切法条结论，严禁凭模型记忆编造或背诵文号、条号与现行效力，向用户提供安装配置、官方免费领 Key 步骤及环境变量名 `CHINA_TAX_MCP_API_KEY`（支持 OAuth 2.1 的客户端可直接填写端点并在浏览器完成登录授权）。
 
 仅在首次接入或尚未确认连通时调用一次 `get_source({"identifier": "5237365"})`，核对返回题名《中华人民共和国增值税法》，通过后再继续取证。优先读取 `structuredContent.result.status` 与 `result.payload`；仅返回文本的宿主可解析其中同一份 JSON。请求只传工具声明的字段，日期统一写为 YYYY-MM-DD。
 
-## 商业 MCP 九工具输入输出契约
+## 商业 MCP 九工具输入输出契约及账号查询
 
 | 工具 | 请求及响应要点 |
 | --- | --- |
-| `search_evidence` | 必填 `query` 1–500 字，可选 `as_of`、`tax_type`、`region`、`content_type`、`top_k`（1–10，常规 5–8）。地区可用省名或六位区划码。先读顶层 `result.query_diagnostics` 与 `work_and_handoff.next_step`。 |
+| `search_evidence` | 必填 `query` 1–500 字，可选 `as_of`、`tax_type`、`region`、`content_type`、`top_k`（1–8，常规 5–8）。地区可用省名或六位区划码。先读顶层 `result.query_diagnostics` 与 `work_and_handoff.next_step`。 |
 | `get_source` | 必填 `identifier` 1–160 字，可用真实命中的文档标识、精确文号或题名。核对 `canonical_document_id`、`primary_document_number`、`official_sources`、`evidence` 及正文是否截断。 |
 | `get_clause` | 必填 `source_id` 与 `locator`，各 1–80 字。用实际条号或定位符取得 `clause_text`、`ordinal`、`char_start`、`char_end` 或 `passage_ref`；读 `clause_context.extracted_guards` 内的 `time_windows`、`numeric_thresholds`、`provisos_and_exclusions`、`unit_and_scope_alerts`，沿 `adjacent_clauses` 回读程序衔接，沿 `related_changes` 核修订延续。 |
 | `check_validity` | 请求只接受必填的 `source_id` 与可选的 `as_of`，不传 `business_date`。从响应的 `clause_validity` 核查条款级变更，从 `source.currentness.validity_tier` 读效力证据等级，核对 `effectivity_status`、`as_of_projection.determination`、`as_of_verdict` 与 `status_basis`。 |
@@ -32,6 +40,7 @@
 | `compare_source_versions` | `left_ref`、`right_ref` 均须取检索或回读返回的 `canonical_document_id` 或 `version_id`，各为 8–160 位 ASCII 标识，字符格式为 `^[A-Za-z0-9][A-Za-z0-9._:-]*$`；中文文号或 7 位样例 `5237365` 须先用 `get_source` 解析，不能直接比对。`comparison_scope` 取 `lineage`、`structure`、`content` 或 `all`。 |
 | `search_enterprise_context` | 必填 `query`，可选 `as_of`、`legal_entity_ref`、`business_entity_ref`、`cursor`。仅用于用户有权使用且明确需要的企业上下文；返回 `unavailable` 时说明能力未启用，公共法规不能证明企业事实。 |
 | `submit_product_feedback` | 必填 `category`（`zero_result`、`citation`、`validity`、`access`、`quota`、`other`）、`feedback_text`（1–2000 字）、`consent`，可选 `expected_outcome`、`context_ref`。须由用户明确同意发送具体脱敏内容才传 `consent=true`。 |
+| `get_account_status` | 无入参。仅在用户询问套餐、可用次数、到期日或遇到额度限制时查询本人账号。 |
 
 ## 税种筛选
 
