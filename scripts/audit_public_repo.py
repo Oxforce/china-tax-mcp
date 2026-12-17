@@ -402,7 +402,7 @@ class Audit:
         for rel in ("README.md", "docs/weekly-updates.md"):
             baseline = all_text.get(rel, "")
             if not all(x in baseline for x in ("2 万余份", "26 万余条", "8,500 余万字", "1.7 万余条",
-                                                "1,600 余份", "24 个核心主题领域", "数据更新至 2026 年 12 月 4 日")):
+                                                "1,600 余份", "24 个核心主题领域", "数据更新至 2026 年 12 月 17 日")):
                 self.issue("public", rel)
         blocks = re.findall(r"(?ms)^```text\n(.*?)\n```$", all_text.get(PROMPT_FILE, ""))
         if [digest(b) for b in blocks] != PROMPT_HASHES:
