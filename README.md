@@ -71,18 +71,18 @@
 
 | Skill 定义与适用任务 | 官网 ZIP |
 | --- | --- |
-| [财税实务专家团](skills/china-tax-expert-team/SKILL.md) · 一项交易涉及多个税种时，按问题分派取证并统一审引文。 | [2.0.0](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-expert-team.zip) |
-| [通用依据查询](skills/china-tax-knowledge/SKILL.md) · 从业务描述定位文件、条文和业务日效力。 | [2.0.0](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-knowledge.zip) |
-| [政策时效与新旧法](skills/china-tax-validity-guard/SKILL.md) · 对照两个业务日，查清施行、过渡与废止。 | [2.0.0](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-validity-guard.zip) |
-| [税收优惠适用](skills/china-tax-incentive-checker/SKILL.md) · 逐项核对适用条件、门槛和待补资料。 | [2.0.0](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-incentive-checker.zip) |
-| [文稿引文核验](skills/china-tax-citation-auditor/SKILL.md) · 把意见稿中的文号、引句与官方原文逐项对照。 | [2.0.0](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-citation-auditor.zip) |
-| [跨境支付与税收协定](skills/china-tax-crossborder-withholding/SKILL.md) · 核查对外付款代扣义务、居民身份与协定条件。 | [2.0.0](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-crossborder-withholding.zip) |
-| [股权、信托与重组](skills/china-tax-equity-ma-advisor/SKILL.md) · 查股权转让计税依据、重组条件和申报材料。 | [2.0.0](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-equity-ma-advisor.zip) |
-| [个税与薪酬激励](skills/china-tax-iit-payroll/SKILL.md) · 核查年终奖、专项附加扣除和股权激励。 | [1.0.0](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-iit-payroll.zip) |
-| [企业所得税汇算清缴](skills/china-tax-cit-annual-filing/SKILL.md) · 从费用扣除、亏损结转定位年度纳税调整。 | [1.0.0](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-cit-annual-filing.zip) |
-| [进项抵扣与扣除凭证](skills/china-tax-invoice-deduction/SKILL.md) · 核对数电票、进项转出和扣除凭证补救条件。 | [1.0.0](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-invoice-deduction.zip) |
-| [会计准则与税会差异](skills/china-tax-accounting-treatment/SKILL.md) · 查准则条款、账务处理和税会差异。 | [1.1.0](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-accounting-treatment.zip) |
-| [财税考试专家团](skills/china-tax-exam-team/SKILL.md) · 按考纲年份拆题，复核模拟题答案、算式和引文。 | [2.0.0](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-exam-team.zip) |
+| [财税实务专家团](skills/china-tax-expert-team/SKILL.md) · 一项交易涉及多个税种时，按问题分派取证并统一审引文。 | [2.0.1](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-expert-team.zip) |
+| [通用依据查询](skills/china-tax-knowledge/SKILL.md) · 从业务描述定位文件、条文和业务日效力。 | [2.0.1](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-knowledge.zip) |
+| [政策时效与新旧法](skills/china-tax-validity-guard/SKILL.md) · 对照两个业务日，查清施行、过渡与废止。 | [2.0.1](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-validity-guard.zip) |
+| [税收优惠适用](skills/china-tax-incentive-checker/SKILL.md) · 逐项核对适用条件、门槛和待补资料。 | [2.0.1](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-incentive-checker.zip) |
+| [文稿引文核验](skills/china-tax-citation-auditor/SKILL.md) · 把意见稿中的文号、引句与官方原文逐项对照。 | [2.0.1](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-citation-auditor.zip) |
+| [跨境支付与税收协定](skills/china-tax-crossborder-withholding/SKILL.md) · 核查对外付款代扣义务、居民身份与协定条件。 | [2.0.1](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-crossborder-withholding.zip) |
+| [股权、信托与重组](skills/china-tax-equity-ma-advisor/SKILL.md) · 查股权转让计税依据、重组条件和申报材料。 | [2.0.1](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-equity-ma-advisor.zip) |
+| [个税与薪酬激励](skills/china-tax-iit-payroll/SKILL.md) · 核查年终奖、专项附加扣除和股权激励。 | [1.0.1](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-iit-payroll.zip) |
+| [企业所得税汇算清缴](skills/china-tax-cit-annual-filing/SKILL.md) · 从费用扣除、亏损结转定位年度纳税调整。 | [1.0.1](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-cit-annual-filing.zip) |
+| [进项抵扣与扣除凭证](skills/china-tax-invoice-deduction/SKILL.md) · 核对数电票、进项转出和扣除凭证补救条件。 | [1.0.1](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-invoice-deduction.zip) |
+| [会计准则与税会差异](skills/china-tax-accounting-treatment/SKILL.md) · 查准则条款、账务处理和税会差异。 | [1.1.1](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-accounting-treatment.zip) |
+| [财税考试专家团](skills/china-tax-exam-team/SKILL.md) · 按考纲年份拆题，复核模拟题答案、算式和引文。 | [2.0.1](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/china-tax-exam-team.zip) |
 
 仓内保留 12 枚 Skill 的定义及纯文本依赖。专家指南与路由表收在各自的 `references/` 中，来源状态使用公开表述。上表提供官网原版 ZIP 的下载直链，每个包的 SHA-256 见发行清单。[官网安装说明](https://chinataxmcp.caixiaoyun.com.cn/skills.html) · [版本与下载清单](skills/skills-manifest.json) · [仓内校验清单](skills/SHA256SUMS)
 

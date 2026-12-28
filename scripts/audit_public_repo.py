@@ -34,18 +34,18 @@ CHECKS = {
 
 # Fingerprints of the approved public text trees, including names and dependencies.
 PACKS = {
-    "china-tax-accounting-treatment": "934dc02e391869f58042b4ce64b9d9c8eacc70b8e3d6a36ec63e014cf1763e7f",
-    "china-tax-cit-annual-filing": "821532d19016219d537c3eaef537bc2c1203065d852c88bfcd6e6d11804f335d",
-    "china-tax-citation-auditor": "46b3b5c78bbe21fbd8afe76ccf0e7e08fae3b749cede708156a8c7cc17582921",
-    "china-tax-crossborder-withholding": "df0f57009fd1527d399cbd3b5165aeed5395015d19a7f0b3f9c0d5e4e96294a9",
-    "china-tax-equity-ma-advisor": "37fd34d294e5fbea8e0b9379dce5576b3d59c9612cc7bfaf4043e431a66592ff",
-    "china-tax-exam-team": "b8398c9c7d13f08c691c1dd78c3277d598b0f30ace1db38ff3fec0b0fa738b7d",
-    "china-tax-expert-team": "594b708d298d1a42308445d862b59fdce86a45dbc7bf833bc91dbd5812c5d950",
-    "china-tax-iit-payroll": "21c223db559a75999291d9f44f69ffb160363cc25b6969769c44b658ee5426e4",
-    "china-tax-incentive-checker": "7b800a23289d22375b8d44452d4b9430c91dec7e3c73cf8061691f09f93ab5dd",
-    "china-tax-invoice-deduction": "5fa83ab2e0b541f3e07d5333e1075d3b2ad0d73f4f3ef68459d02c475e24cf5e",
-    "china-tax-knowledge": "f973db752f60c027839416a2406b8afeabd1565e70bacf884823f93fdd1da00a",
-    "china-tax-validity-guard": "7b4b0ede43047d28ef4bc654506acbad84b8c8fdf227290a494882568f527929",
+    "china-tax-accounting-treatment": "1c2d47d627b9fb029c0dad1bc0c0e4b78d5654d195631d23274f7812baad2f27",
+    "china-tax-cit-annual-filing": "a47c8655c96ddaea58e64c2bbf57924522f1b1e4a9914c204df2a4505e539e82",
+    "china-tax-citation-auditor": "2a376e2202dd1ae43552f6eae846eac030077fd35bcabfcfd6c3b20337cac74c",
+    "china-tax-crossborder-withholding": "d9341804aa2887e13ab9bdc207b1c3997865ccead3cd1177a6967cd56a66da13",
+    "china-tax-equity-ma-advisor": "2bfc071de95d57a85000fb5ec252d5cabbe8fc4797c4bc63dbf4daf9e3ef23c6",
+    "china-tax-exam-team": "7d4d603f047a60147b7bb18ddc0bfbdcf82f652ce01412d2eb53f7ab6af30028",
+    "china-tax-expert-team": "3f8bb3beb2247daa19543fdad762ce49cef1eed9d17348a30cdf4197c4bc6c8b",
+    "china-tax-iit-payroll": "5041c18bd98a2583cf9eea95b30c90ccf4bbb88344b83eb9950dbe8318947574",
+    "china-tax-incentive-checker": "749d5c5417ceca50706b2435dcd90410bf1cb264df1eead5412b05f9e7f7cf19",
+    "china-tax-invoice-deduction": "1d47fe50c1aff2191c242bc9b5ad72488fdb70780b8aac0d6d9944954ad72fc2",
+    "china-tax-knowledge": "41cccde6f55b10b10387c1118cfa64b1a131ff8ce8db50a3ddc7fc724d48ad1a",
+    "china-tax-validity-guard": "76b9d40ef397af6e17662c5e74cdea584f3b39aee7524d3928f6918ea537dc0a",
 }
 ASSETS = {
     "assets/ctk-logo-tile-128.png": "78bdf2400e494f7ced9d9f153a93f01b3bc10d9890c3ce7c91d509a7323d05a4",
@@ -55,8 +55,8 @@ ASSETS = {
 MANIFEST = "skills/skills-manifest.json"
 SUMS = "skills/SHA256SUMS"
 DISTRIBUTION = {
-    MANIFEST: "ca75acbfc50f1b3ea3defd06899166372829f5e15faec03ddec63ab087b43c15",
-    SUMS: "f46856ed19602cfea2b143cb902efef4d318ab6c673c5b3624a589c72714a5d7",
+    MANIFEST: "df03d5db40d6bee4508b2338a50ba6860f34ee187c8cb4ee44e5f997561f37b6",
+    SUMS: "fb80a4216dbdc28331e93c39c68ddeeab4682b349e4ebf8669afe8a2e68eb167",
 }
 PROMPT_FILE = "examples/ai-auto-install-prompts.md"
 PROMPT_HASHES = [
@@ -83,8 +83,8 @@ PUBLIC_NUMBERS = {
     "100", "128", "160", "180", "200", "256", "299", "300", "380", "399",
     "400", "403", "500", "640", "826", "999", "1214", "1500", "1600", "1741",
     "1980", "2000", "2009", "2011", "2014", "2018", "2021", "2023", "2024", "2025",
-    "2026", "2027", "2029", "8000", "8500", "12366", "14301", "14329", "14448", "14451",
-    "14463", "14510", "14548", "14570", "14605", "15495", "20000", "26744", "28237", "44565",
+    "2026", "2027", "2029", "8000", "8500", "12366", "14646", "14673", "14791", "14795",
+    "14842", "14854", "14893", "14914", "14949", "15835", "20000", "27154", "28237", "44908",
     "46213", "100000", "126596", "200806", "202308", "202309", "202612", "240000", "260000", "475569",
     "1283386", "3899759", "3905381", "4007061", "4007096", "5237365",
 }
