@@ -133,7 +133,7 @@ BACKEND = re.compile(
 NUMBERS = re.compile(r"(?<![a-zA-Z0-9])\d+(?:[, \u202f]\d{3}(?!\d))*(?:\.\d+)?(?![a-zA-Z0-9])")
 WORDS = re.compile(r"[a-z][a-z0-9_]*(?:-[a-z0-9_]+)*", re.I | re.ASCII)
 BENCHMARK = re.compile(r"(?:盲[测评]|blind[- ]?(?:test|eval|benchmark))[^\n。]{0,40}(?:\d|得分|评分|分数|准确率|score)", re.I)
-POLICY_URL = "https://chinataxmcp.caixiaoyun.com.cn/fair-use-2026-12-01-01.html"
+POLICY_URL = "https://chinataxmcp.caixiaoyun.com.cn/fair-use-2026-12-23-01.html"
 OPERATOR = "深圳市财芯科技有限公司"
 AUTHOR_HEADINGS = {"README.md": "发起人与作者背景（Maintainer / Author）", "README_EN.md": "Maintainer / Author"}
 
@@ -390,14 +390,14 @@ class Audit:
                 self.issue("brand", rel)
         for rel in ("README.md", "docs/pricing-and-access.md"):
             doc = all_text.get(rel, "")
-            if not all(x in doc for x in ("14 天", "500 次/日", "30 次/日", "2,000 次/日", "不自动", POLICY_URL)):
+            if not all(x in doc for x in ("14 天", "100 次/日", "500 次/日", "30 次/日", "2,000 次/日", "不自动", POLICY_URL)):
                 self.issue("public", rel)
             for row in doc.splitlines():
-                if row.startswith("|") and any(p in row for p in ("新用户体验", "个人月度会员", "个人早鸟年卡", "个人创始终身会员")):
-                    if "500 次/日" not in row:
+                for plan, quota in (("新用户体验", "100 次/日"), ("One 会员", "500 次/日"), ("知识库终身版", "500 次/日")):
+                    if row.startswith("|") and plan in row and quota not in row:
                         self.issue("public", rel)
         english = all_text.get("README_EN.md", "")
-        if not all(x in english for x in ("+86", "SMS", "14-day", "500 calls/day", "30 calls/day", "zero auto-renewal", POLICY_URL)):
+        if not all(x in english for x in ("+86", "SMS", "14-day", "100 calls/day", "500 calls/day", "30 calls/day", "zero auto-renewal", POLICY_URL)):
             self.issue("public", "README_EN.md")
         for rel in ("README.md", "docs/weekly-updates.md"):
             baseline = all_text.get(rel, "")

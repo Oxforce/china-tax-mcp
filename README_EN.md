@@ -4,7 +4,7 @@
 
 China Tax Knowledge Base MCP connects an AI client to Chinese tax regulations, accounting standards and official guidance through the Model Context Protocol. Give it a transaction date to check which rules applied. A response can include the document number, article, effective date and a link to the issuing authority. The sources and most Skill instructions are in Chinese.
 
-**Registration currently requires a mainland China (+86) mobile number that can receive an SMS verification code.** The 14-day free trial includes **500 calls/day**. At expiry, the account automatically falls back to the **30 calls/day free tier**, with **zero auto-renewal and no automatic charge**. [Pricing and access](docs/pricing-and-access.md) · [Personal Fair Use Policy](https://chinataxmcp.caixiaoyun.com.cn/fair-use-2026-12-01-01.html)
+**Registration currently requires a mainland China (+86) mobile number that can receive an SMS verification code.** The 14-day free trial includes **100 calls/day**. At expiry, the account automatically falls back to the **30 calls/day free tier**, with **zero auto-renewal and no automatic charge**. [Pricing and access](docs/pricing-and-access.md) · [Personal Fair Use Policy](https://chinataxmcp.caixiaoyun.com.cn/fair-use-2026-12-23-01.html)
 
 ## Connect a client
 
@@ -32,7 +32,7 @@ The public snapshot of 28 December 2026 covers more than 20,000 full-text docume
 
 The 12 companion Skills cover general research, specialist practice, a coordinated practice team and exam preparation. Choose the practice team or individual practice Skills for the same task. Download an original ZIP from the official catalog. For an identically named GitHub Release asset, compare its SHA-256 with the official checksum list for **that version**. [Definitions and download links](README.md#12-枚财税-skill) · [Official checksums](https://chinataxmcp.caixiaoyun.com.cn/downloads/skills/SHA256SUMS)
 
-Personal memberships include 500 calls/day for individual use. The single-user commercial annual plan includes 2,000 calls/day. Enterprise pricing, quotas and service levels are set by written agreement. [Official pricing](https://chinataxmcp.caixiaoyun.com.cn/pricing.html)
+The CaiXiaoYun One membership (¥9.9 a month or ¥99 a year) and the lifetime knowledge-base licence (¥399) include 500 calls/day for individual use. The single-user commercial plan (¥299 a year) includes 2,000 calls/day. Enterprise pricing, quotas and service levels are set by written agreement. [Official pricing](https://chinataxmcp.caixiaoyun.com.cn/pricing.html)
 
 ## Service operator
 
