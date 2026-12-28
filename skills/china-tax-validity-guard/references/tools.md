@@ -8,7 +8,7 @@
 | --- | --- |
 | `search_evidence` | 同一主题与地区分别传 `as_of` 为 `2025-12-31`、`2026-01-01`，检索旧规、新法及过渡条款。 |
 | `get_source`、`get_clause` | 用 `identifier` 确认颁布机关和题名，再以 `source_id`、`locator` 回读施行条款、废止对象及特定主体过渡条款。 |
-| `check_validity` | 对两日所用的每份来源分别传 `source_id`、`as_of`，从响应的 `clause_validity` 核查条款级变更并记录 `as_of_verdict`。 |
+| `check_validity` | 对两日所用的每份来源分别传 `source_id`、`as_of`，只关心某一条时加传 `clause`；从响应的 `clause_validity` 核查条款级变更并记录 `as_of_verdict`。 |
 | `trace_relations` | `direction` 取 `in`、`out` 或 `both`，只据 `bearing=true` 边回读后件；遇 403 按统一协议改读 `related_changes`。 |
 | `compare_source_versions` | `left_ref` 与 `right_ref` 均取 8–160 位 ASCII 标识（`canonical_document_id` 或 `version_id`，格式 `^[A-Za-z0-9][A-Za-z0-9._:-]*$`）；中文文号或 7 位样例 `5237365` 先用 `get_source` 解析。 |
 

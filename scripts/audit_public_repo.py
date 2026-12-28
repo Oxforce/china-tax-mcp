@@ -34,18 +34,18 @@ CHECKS = {
 
 # Fingerprints of the approved public text trees, including names and dependencies.
 PACKS = {
-    "china-tax-accounting-treatment": "779ec2c0f4c1826865d61c843a9b609803c8571c5fbbd1821047a11f397799cc",
-    "china-tax-cit-annual-filing": "7697bbd4f4f4bfb61d53264493d098978e48ec9738f53eeebb1e3d9e0c561899",
-    "china-tax-citation-auditor": "60bb8fb92c8ef34b87821be591537c7989a1f9891233124fa64a52dba8b88cc8",
-    "china-tax-crossborder-withholding": "bcb17f2f38f603811b165c4673f29122184457218876c980708cb9ec707a5d64",
-    "china-tax-equity-ma-advisor": "7bf9979c10e3bbffb6763ce4eb225cf6a1b5599128f53ecd97dcfe1354dff381",
-    "china-tax-exam-team": "8adc4f7cefaa960aa8dab744fae019088dd479069347b4f823072bc8d1b6d474",
-    "china-tax-expert-team": "b570ebb365ace653236a042b2e89dede7aa7d7a0240631f65238358df6fb58ea",
-    "china-tax-iit-payroll": "7d3e3896a12406571005c956e742f6f727b6c692673bae8a8cfdd655870563be",
-    "china-tax-incentive-checker": "5c1c40cee63b31c3624c062b6cc2fc91968717eb85fb27ede24d918236803d7b",
-    "china-tax-invoice-deduction": "39bbff4253a399f4ed5ad27f74210878cf5bcab4b1d2e5d6b230a64255483c30",
-    "china-tax-knowledge": "4d847d935cba52ca76b3ec96dcdf2736b05e87c8cdf4b7f81fe4b710584591fa",
-    "china-tax-validity-guard": "3d295648d092d06d2b11706ac9b63bb609bed2a6f394a1734e00f98e57ca5664",
+    "china-tax-accounting-treatment": "934dc02e391869f58042b4ce64b9d9c8eacc70b8e3d6a36ec63e014cf1763e7f",
+    "china-tax-cit-annual-filing": "821532d19016219d537c3eaef537bc2c1203065d852c88bfcd6e6d11804f335d",
+    "china-tax-citation-auditor": "46b3b5c78bbe21fbd8afe76ccf0e7e08fae3b749cede708156a8c7cc17582921",
+    "china-tax-crossborder-withholding": "df0f57009fd1527d399cbd3b5165aeed5395015d19a7f0b3f9c0d5e4e96294a9",
+    "china-tax-equity-ma-advisor": "37fd34d294e5fbea8e0b9379dce5576b3d59c9612cc7bfaf4043e431a66592ff",
+    "china-tax-exam-team": "b8398c9c7d13f08c691c1dd78c3277d598b0f30ace1db38ff3fec0b0fa738b7d",
+    "china-tax-expert-team": "594b708d298d1a42308445d862b59fdce86a45dbc7bf833bc91dbd5812c5d950",
+    "china-tax-iit-payroll": "21c223db559a75999291d9f44f69ffb160363cc25b6969769c44b658ee5426e4",
+    "china-tax-incentive-checker": "7b800a23289d22375b8d44452d4b9430c91dec7e3c73cf8061691f09f93ab5dd",
+    "china-tax-invoice-deduction": "5fa83ab2e0b541f3e07d5333e1075d3b2ad0d73f4f3ef68459d02c475e24cf5e",
+    "china-tax-knowledge": "f973db752f60c027839416a2406b8afeabd1565e70bacf884823f93fdd1da00a",
+    "china-tax-validity-guard": "7b4b0ede43047d28ef4bc654506acbad84b8c8fdf227290a494882568f527929",
 }
 ASSETS = {
     "assets/ctk-logo-tile-128.png": "78bdf2400e494f7ced9d9f153a93f01b3bc10d9890c3ce7c91d509a7323d05a4",
@@ -55,8 +55,8 @@ ASSETS = {
 MANIFEST = "skills/skills-manifest.json"
 SUMS = "skills/SHA256SUMS"
 DISTRIBUTION = {
-    MANIFEST: "374b39e003a5ffd740d5751036c9e0ef496ee8b3d1aa14ce202abdd0bdef628c",
-    SUMS: "d34caa944f4acf5a5fc9fa9973a082f39d4d7183808b4dc7ca86086254e53692",
+    MANIFEST: "ca75acbfc50f1b3ea3defd06899166372829f5e15faec03ddec63ab087b43c15",
+    SUMS: "f46856ed19602cfea2b143cb902efef4d318ab6c673c5b3624a589c72714a5d7",
 }
 PROMPT_FILE = "examples/ai-auto-install-prompts.md"
 PROMPT_HASHES = [
@@ -81,12 +81,12 @@ for pack in TEAM_PACKS:
 # public counters. This avoids shipping an enumerable digest list of private metrics.
 PUBLIC_NUMBERS = {
     "100", "128", "160", "180", "200", "256", "299", "300", "380", "399",
-    "400", "403", "500", "640", "826", "999", "1500", "1600", "1741", "1980",
-    "2000", "2009", "2011", "2014", "2018", "2021", "2023", "2024", "2025", "2026",
-    "2027", "8500", "12929", "12951", "13072", "13076", "13079", "13138", "13176", "13198",
-    "13233", "13957", "13985", "14100", "14104", "14107", "14123", "14166", "14204", "14226",
-    "14261", "15151", "19000", "20000", "25365", "26400", "43192", "44221", "46213", "126596",
-    "200806", "202308", "202309", "240000", "260000", "475569", "3899759", "3905381", "5237365",
+    "400", "403", "500", "640", "826", "999", "1214", "1500", "1600", "1741",
+    "1980", "2000", "2009", "2011", "2014", "2018", "2021", "2023", "2024", "2025",
+    "2026", "2027", "2029", "8000", "8500", "12366", "14301", "14329", "14448", "14451",
+    "14463", "14510", "14548", "14570", "14605", "15495", "20000", "26744", "28237", "44565",
+    "46213", "100000", "126596", "200806", "202308", "202309", "202612", "240000", "260000", "475569",
+    "1283386", "3899759", "3905381", "4007061", "4007096", "5237365",
 }
 # Exact protocol names are permitted in the fingerprinted Skill text only.
 TOOL_HASHES = {
@@ -401,8 +401,8 @@ class Audit:
             self.issue("public", "README_EN.md")
         for rel in ("README.md", "docs/weekly-updates.md"):
             baseline = all_text.get(rel, "")
-            if not all(x in baseline for x in ("2 万余份", "26 万余条", "8,500 余万字", "1.7 万余条",
-                                                "1,600 余份", "24 个核心主题领域", "数据更新至 2026 年 12 月 17 日")):
+            if not all(x in baseline for x in ("2 万余份", "26 万余条", "8,000 余万字", "法规关联关系 2 万余条",
+                                                "1,600 余份", "24 个核心主题领域", "数据更新至 2026 年 12 月 28 日")):
                 self.issue("public", rel)
         blocks = re.findall(r"(?ms)^```text\n(.*?)\n```$", all_text.get(PROMPT_FILE, ""))
         if [digest(b) for b in blocks] != PROMPT_HASHES:
