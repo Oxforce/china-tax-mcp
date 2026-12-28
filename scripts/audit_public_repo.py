@@ -49,7 +49,10 @@ PACKS = {
 }
 ASSETS = {
     "assets/ctk-logo-tile-128.png": "78bdf2400e494f7ced9d9f153a93f01b3bc10d9890c3ce7c91d509a7323d05a4",
-    "assets/og-cover.png": "d9e0e319b3bdc3346969dfd5caf266ed799be7672336adb62da63ca276f827bb",
+    "assets/hero.jpg": "7f46f99668ee4d31a8600fd54d12e4f68d783d0c9813292afee08e12738a3af3",
+    "assets/by-date.jpg": "990e887f5cfdf419e7372589ed0a6bc5efe9fed77e32a9861b50791625dff216",
+    "assets/graph.jpg": "42525918c8db9d8f02e1dfa5665e58bcc40c0e0d46b8fa403a6f72943e843e25",
+    "assets/social-preview.png": "8e776197a49ccc3a583c7c0eca6d4df4041bf47dd0c750c2689eb800962d8a5c",
     "assets/team-wecom.png": "8a5a9feb7cbc1e0335fbe859af30199931723a0ea061a8bedbfc92a1ce73ef84",
 }
 MANIFEST = "skills/skills-manifest.json"
@@ -81,8 +84,8 @@ for pack in TEAM_PACKS:
 # public counters. This avoids shipping an enumerable digest list of private metrics.
 PUBLIC_NUMBERS = {
     "100", "128", "160", "180", "200", "256", "299", "300", "380", "399",
-    "400", "403", "500", "640", "826", "999", "1214", "1500", "1600", "1741",
-    "1980", "2000", "2009", "2011", "2014", "2018", "2021", "2023", "2024", "2025",
+    "400", "403", "500", "640", "800", "826", "999", "1214", "1500", "1600", "1741",
+    "1980", "2000", "2009", "2011", "2014", "2016", "2018", "2021", "2023", "2024", "2025",
     "2026", "2027", "2029", "8000", "8500", "12366", "14646", "14673", "14791", "14795",
     "14842", "14854", "14893", "14914", "14949", "15835", "20000", "27154", "28237", "44908",
     "46213", "100000", "126596", "200806", "202308", "202309", "202612", "240000", "260000", "475569",

@@ -6,6 +6,8 @@ China Tax Knowledge Base MCP connects an AI client to Chinese tax regulations, a
 
 **Registration currently requires a mainland China (+86) mobile number that can receive an SMS verification code.** The 14-day free trial includes **100 calls/day**. At expiry, the account automatically falls back to the **30 calls/day free tier**, with **zero auto-renewal and no automatic charge**. [Pricing and access](docs/pricing-and-access.md) · [Personal Fair Use Policy](https://chinataxmcp.caixiaoyun.com.cn/fair-use-2026-12-23-01.html)
 
+<img src="assets/hero.jpg" width="800" alt="Sample answer: rules in force and repealed on the chosen date, each with an official source">
+
 ## Connect a client
 
 Add a server named `china-tax-mcp` with **Streamable HTTP** and the URL `https://mcpapi.caixiaoyun.com.cn/mcp`. In clients with OAuth 2.1 support, open the authorization page, sign in, review the requested access and approve the connection. This flow does not require an API key.
